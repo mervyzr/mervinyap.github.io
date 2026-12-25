@@ -1,11 +1,11 @@
 ---
-title: "Talk 2 on Relevant Topic in Your Field"
+title: "SFB Retreat 2026"
 collection: talks
-type: "Talk"
-permalink: /talks/2014-02-01-talk-2
-venue: "London School of Testing"
-date: 2014-02-01
-location: "London, UK"
+type: "Poster"
+permalink: /talks/2026-03-10-sfb-retreat
+venue: "Physikzentrum Bad Honnef"
+date: 2026-03-10
+location: "Bad Honnef, North Rhine-Westphalia, Germany"
 ---
 
 [More information here](http://example2.com)
